@@ -6,6 +6,7 @@ import androidx.security.crypto.EncryptedSharedPreferences
 import androidx.security.crypto.MasterKey
 import androidx.core.content.edit
 
+
 object SecureStorage {
     private const val PREF_NAME = "secure_prefs"
     private const val KEY_USERNAME = "username"

@@ -3,8 +3,6 @@ package org.ecews.e2si.features.e2si_forms.presentation.medical_notes.viewmodels
 import androidx.compose.runtime.State
 import androidx.compose.runtime.mutableStateOf
 import androidx.lifecycle.ViewModel
-import androidx.lifecycle.viewModelScope
-import com.beust.klaxon.Klaxon
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -17,12 +15,9 @@ import org.ecews.e2si.features.e2si_forms.data.remote.dto.ConsultationDTO
 import org.ecews.e2si.features.e2si_forms.data.remote.dto.convertCCDToCD
 import org.ecews.e2si.features.e2si_forms.domain.repositories.AppointmentRepository
 import org.ecews.e2si.features.e2si_forms.domain.repositories.ConsultationRepository
-import org.ecews.e2si.features.e2si_forms.presentation.appointment.viewmodels.AppointmentPageViewModel
 import org.ecews.e2si.features.e2si_forms.presentation.medical_notes.events.CreateConsultationEvents
 import org.ecews.e2si.features.e2si_forms.presentation.medical_notes.states.ConsultationPageState
 import retrofit2.Call
-import retrofit2.Callback
-import retrofit2.Response
 import javax.inject.Inject
 
 @HiltViewModel
